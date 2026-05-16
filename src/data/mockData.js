@@ -1,0 +1,92 @@
+export const sampleHolidays = [
+  { id: 1, name: 'Independence Day', date: '2026-08-15' },
+  { id: 2, name: 'Labor Day', date: '2026-09-01' },
+  { id: 3, name: 'Festival Holiday', date: '2026-10-21' },
+];
+
+export const sampleActivities = [
+  { id: 1, title: 'Leave applied for Casual Leave', time: '2 hours ago', status: 'Pending' },
+  { id: 2, title: 'Sick leave approved by manager', time: '1 day ago', status: 'Approved' },
+  { id: 3, title: 'Rejected: Annual leave request', time: '3 days ago', status: 'Rejected' },
+];
+
+export const sampleRequests = [
+  {
+    id: 1,
+    type: 'Casual Leave',
+    startDate: '2026-05-20',
+    endDate: '2026-05-21',
+    duration: 2,
+    status: 'Pending',
+    reason: 'Family event and personal work.',
+    submittedAt: '2026-05-10T09:20:00Z',
+    halfDay: false,
+    attachment: null,
+  },
+  {
+    id: 2,
+    type: 'Sick Leave',
+    startDate: '2026-04-18',
+    endDate: '2026-04-18',
+    duration: 0.5,
+    status: 'Approved',
+    reason: 'Doctor appointment and recovery.',
+    submittedAt: '2026-04-16T08:30:00Z',
+    halfDay: true,
+    attachment: 'medical-note.pdf',
+  },
+  {
+    id: 3,
+    type: 'Casual Leave',
+    startDate: '2026-03-12',
+    endDate: '2026-03-13',
+    duration: 2,
+    status: 'Rejected',
+    reason: 'Personal travel plans.',
+    submittedAt: '2026-03-07T12:10:00Z',
+    halfDay: false,
+    attachment: null,
+  },
+];
+
+export const sampleTeamRequests = [
+  {
+    id: 11,
+    employee: 'Priya Sharma',
+    type: 'Casual Leave',
+    startDate: '2026-05-22',
+    endDate: '2026-05-24',
+    duration: 3,
+    status: 'Pending',
+    reason: 'Conference attendance.',
+    submittedAt: '2026-05-12T10:00:00Z',
+    managerComment: null,
+    reviewedAt: null,
+  },
+  {
+    id: 12,
+    employee: 'Daniel Lee',
+    type: 'Sick Leave',
+    startDate: '2026-05-14',
+    endDate: '2026-05-15',
+    duration: 2,
+    status: 'Approved',
+    reason: 'Health recovery.',
+    submittedAt: '2026-05-10T08:40:00Z',
+    managerComment: 'Take care and share updates.',
+    reviewedAt: '2026-05-11T14:20:00Z',
+  },
+  {
+    id: 13,
+    employee: 'Sara Ahmed',
+    type: 'Sick Leave',
+    startDate: '2026-05-25',
+    endDate: '2026-05-25',
+    duration: 1,
+    status: 'Pending',
+    reason: 'Medical checkup.',
+    submittedAt: '2026-05-13T13:15:00Z',
+    managerComment: null,
+    reviewedAt: null,
+  },
+];
